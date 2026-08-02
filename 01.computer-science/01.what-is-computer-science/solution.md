@@ -41,4 +41,4 @@ Explain the statement _"Computer Science is not just about writing code"_ in you
 
 **Answer:**
 
-> [Write your detailed explanation here...]
+> [Computer Science is the study of solving problems using computers and technology. Writing code is only one part of Computer Science. Before writing code, we need to understand the problem, design solutions, organize data, create algorithms, and consider how systems work efficiently. Computer Science also includes areas such as databases, networking, cybersecurity, artificial intelligence, and software design. Therefore, a good computer scientist is not only a programmer but also a problem solver who can create useful solutions for real-world problems.]
