@@ -51,4 +51,4 @@
 #### (c) Converting Decimal `13` to 5-bit Binary
 
 - **Fingers to Raise:** [ Write your answer here... ]
-- **5-bit Binary Code:** `[ ..... ]`
+- **5-bit Binary Code:** `[ 01101 ]`
