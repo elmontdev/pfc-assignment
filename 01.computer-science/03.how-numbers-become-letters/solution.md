@@ -34,7 +34,7 @@
 
 - **'C':** Decimal = `[ 67 ]` | 8-bit Binary = `[ 01000011 ]`
 - **'A':** Decimal = `[ 65 ]` | 8-bit Binary = `[ 01000001 ]`
-- **'T':** Decimal = `[  ]` | 8-bit Binary = `[ 01010100 ]`
+- **'T':** Decimal = `[ 84 ]` | 8-bit Binary = `[ 01010100 ]`
 
 ---
 
